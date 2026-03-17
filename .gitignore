@@ -1,0 +1,9 @@
+# PDF 文件（通常较大，不纳入版本控制）
+*.pdf
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 输出目录
+pages/
